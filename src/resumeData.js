@@ -1,39 +1,46 @@
 const data = {};
 
-data.skills = ['ReactJS', 'Vue', 'Angular', 'Webview Development', 'TypeScript',
-    'PWA', 'NodeJS', 'Javascript', 'HTML', 'CSS', 'GraphQL', 'REST'];
+data.skills = [
+  'React', 'React Native', 'Next.js', 'TypeScript', 'JavaScript', 'HTML', 'CSS',
+  'Node.js', 'Express', 'GraphQL', 'REST', 'gRPC', 'WebSockets',
+  'Design Systems', 'Accessibility (a11y)',
+  'Prompt Engineering', 'LLM Orchestration (LangChain)',
+  'RAG (Retrieval-Augmented Generation)',
+  'SQL (Postgres)', 'NoSQL (MongoDB)', 'CI/CD',
+  'Performance Optimization', 'Observability', 'A/B Testing'
+];
 
-data.objective = `As a software developer with around 7 years of experience my ambition is to combine my knowledge in the fields technology and design. I have a positive attitude and good interpersonal communication skills. With my dedication and enthusiasm I want to develop myself as an IT-specialist in a challenging environment.`;
-  
+data.objective = `AI-driven UI engineer with more than a decade of experience building production web and mobile interfaces, design systems, and backend services. I design and ship AI-powered user experiences using LLMs, embeddings, RAG, and model serving, while ensuring scalable, observable, and secure platforms. I enjoy bridging UX, frontend engineering and applied ML to deliver intuitive, performant, and accessible products.`;
+
 data.info = {
-    name: 'INDRESH TRIPATHI',
-    currentRole: 'Senior Software Engineer @ ALERZO',
-    Mobile: ['+917415690395'],
-    email: 'indreshsde@gmail.com',
-    linkedInURI: 'https://www.linkedin.com/in/indreshtripathi'
+  name: 'INDRESH TRIPATHI',
+  currentRole: 'Vice President, AI & UI — Spectrum @ JP Morgan Chase & Co.',
+  Mobile: ['+917415690395'],
+  email: 'indreshsde@gmail.com',
+  linkedInURI: 'https://www.linkedin.com/in/indreshtripathi'
 };
 
 data.projects = [
   {
-    name: 'Veedez web',
-    technology: 'React, Javascript',
-    description: `Web Application for retailers to track inventory, expenses, invoices, businesses and products.`
-  },{
-    name: 'Admin web',
-    technology: 'React, Javascript',
-    description: `Web Application to manage B2B transaction, warehouses, inventories, customers, fleet and products.`
-  },{
-    name: 'Alerzo Shop',
-    technology: 'React, Javascript',
-    description: `Retailer PWA for retail shop owners to order inventory online.`
-  },{
+    name: 'Spectrum',
+    technology: 'React, TypeScript, Design Systems',
+    description: `Host application used to run multiple AWM applications inside a single shell. Provides app orchestration, theming and runtime integration for micro-frontend apps.`
+  }, {
+    name: 'spectrum-design-system',
+    technology: 'React, TypeScript, Storybook',
+    description: `A shared design system and component library that enables rapid development and consistent UI across Spectrum-hosted applications. Includes design tokens, component variants and accessibility patterns.`
+  }, {
+    name: 'Jupiter — PFM & Investments',
+    technology: 'React, React Native',
+    description: `Personal Finance Manager features including Mutual Funds, FD, RD, Pots, Gold and P2P lending. Implemented investment flows, portfolio screens, account linking, and analytics.`
+  }, {
+    name: 'Alerzo Platform (Veedez, Admin Web, Alerzo Shop)',
+    technology: 'React, PWA, Javascript',
+    description: `Unified Alerzo platform combining Veedez retailer portal, Admin web for B2B operations, and Alerzo Shop PWA for retailers. Features include inventory & order management, invoices, warehouses, fleet integration, and merchant-facing ordering flows.`
+  }, {
     name: 'OlaMoney Postpaid',
     technology: 'Vue.js, webview',
     description: `OlaMoney Postpaid is a fast and easy way to pay for your Ola rides and other online services.`
-  }, {
-    name: 'EMI',
-    technology: 'Vue.js, webview',
-    description: 'EMI is a fast and easy way to pay for your purchases on various merchants.'
   }, {
     name: 'OFS-Console',
     technology: 'React, Redux, Redux thunk, Javascript',
@@ -43,11 +50,11 @@ data.projects = [
     technology: 'Vue.js, webview',
     description: 'Providing complete paperless finance journey for two wheelers and four wheelers vehicles. It has Integration with leading banks. Also integrated with UIDAI and digilocker for smooth kyc verification.'
   }, {
-    name: 'OlaMoney External Merchants',
+    name: 'OlaMoney External Merchants & EMI',
     technology: 'Vue.js, webview',
     description: 'OlaMoney External Merchants is an integration with merchants for online payments.'
   }, {
-    name: 'OlaMoney wallet',
+    name: 'OlaMoney wallet and OlaMoney app',
     technology: 'Vue.js, webview',
     description: `OlaMoney wallet is used to pay for cab fares, mobile bills, DTH recharges and etc.`
   }, {
@@ -66,10 +73,21 @@ data.projects = [
   }
 ];
 
+
 data.roles = [{
+  company: 'JP Morgan Chase & Co.',
+  title: 'Vice President',
+  tenure: 'May 2025 - Present',
+  responsibility: `Lead AI + UI engineering for the Spectrum host platform. Architect and ship LLM-powered user experiences and developer tooling (prompt templates, instruction tuning, vector search, and RAG pipelines) integrated into the Spectrum host and spectrum-design-system. Designed model orchestration and inference pipelines, embedding generation workflows, and integrations with vector databases and Hugging Face models. Built frontend-driven model UX patterns including assistant/chat components, contextual prompts, semantic search, and personalized UI surfaces. Implemented scalable model serving, caching, feature pipelines, observability for model performance, and A/B experiments for ML-backed features. Mentored engineers on prompt engineering, model evaluation, data labeling, and secure model usage.`
+}, {
+  company: 'Jupiter Money',
+  title: 'Senior Software Engineer',
+  tenure: 'March 2022 - April 2025',
+  responsibility: `Delivered AI-driven experiences across web and mobile (React, React Native). Designed and shipped ML/LLM-enabled features: transaction categorization using NLU models, personalized recommendations and nudges driven by embeddings and behavioral signals, conversational assistants and chatbots for customer support and onboarding, and semantic search across transactions. Implemented model inference pipelines, offline feature extraction, lightweight on-device models, and server-side model serving. Collaborated with data science to fine-tune models, define evaluation metrics, run A/B tests, and integrate monitoring for model drift.`
+}, {
   company: 'Alerzo',
   title: 'Senior Software Engineer',
-  tenure: 'October 2021 - Present',
+  tenure: 'October 2021 - March 2022',
   responsibility: `Development of Veedez web app, Alerzo Shop app and admin web app. Building and developing end to end features.
   Working closely with stakeholders to ensure timely deliveries of product.`
 }, {

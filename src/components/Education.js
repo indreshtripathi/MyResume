@@ -5,16 +5,12 @@ const Education = (props) => {
     return (
         <section>
             <h2>Education</h2>
-            <ul> {
-                props.courses.map((course) =>
-                    <li>
-                        <label for="">{course.courseName} : </label>
-                        <span>
-                            {course.result}
-                        </span>
+            <ul>
+                {props.courses.map((course) => (
+                    <li key={course.courseName}>
+                        <strong>{course.courseName}:</strong> {course.result}
                     </li>
-                )
-            }
+                ))}
             </ul>
         </section>
     );

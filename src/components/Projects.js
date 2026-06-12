@@ -8,7 +8,7 @@ const Projects = (props) => {
             <h2>Projects</h2>
             <ul>
                 {props.projects.map((project) =>
-                    <li>
+                    <li key={project.name}>
                         <Project project={project} />
                     </li>
                 )}

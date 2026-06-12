@@ -1,27 +1,13 @@
 import React from "react";
 
 const Project = (props) => {
+    const p = props.project || {};
     return (
-        <section>
-            <div>
-                <label for="">Name: </label>
-                <span>
-                    {props.project.name}
-                </span>
-            </div>
-            <div>
-                <label for="">Technology: </label>
-                <span>
-                    {props.project.technology}
-                </span>
-            </div>
-            <div>
-                <label for="">Description: </label>
-                <span>
-                    {props.project.description}
-                </span>
-            </div>
-        </section>
+        <article>
+            <h3>{p.name}</h3>
+            <p><strong>Technology:</strong> {p.technology}</p>
+            <p>{p.description}</p>
+        </article>
     );
 }
 

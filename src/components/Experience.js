@@ -7,7 +7,7 @@ const Experience = (props) => {
         <section>
             <h2>Experience</h2>
             <ul>
-                { props.roles.map((role) => <li> <Roles role={role} /> </li>) }
+                { props.roles.map((role) => <li key={`${role.company}-${role.title}`}> <Roles role={role} /> </li>) }
             </ul>
         </section>
     );
